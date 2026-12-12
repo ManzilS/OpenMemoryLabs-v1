@@ -2,6 +2,7 @@
 
 **A lab for building and measuring RAG and long-term agent-memory techniques: hybrid BM25/vector retrieval, cross-encoder reranking, HyDE, knowledge-graph context, token budgets, and two graph memory systems (TEEG and PRISM), with an evaluation harness to compare them.**
 
+[![CI](https://github.com/ManzilS/OpenMemoryLabs-v1/actions/workflows/ci.yml/badge.svg)](https://github.com/ManzilS/OpenMemoryLabs-v1/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.12-blue.svg)]()
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-green.svg)](LICENSE)
 
