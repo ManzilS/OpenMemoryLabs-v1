@@ -93,7 +93,12 @@ addopts = "-q"
 
 [tool.coverage.run]
 source = ["oml"]
-omit = ["oml/app/ui.py"]   # Streamlit UI requires a running browser context
+omit = [
+  "oml/app/ui.py",            # Streamlit UI requires a running browser context
+  "oml/app/composer.py",      # Streamlit drag-and-drop composer, same reason
+  "oml/storage/lancedb.py",   # optional backend: lancedb is not a declared dependency
+  "oml/storage/chroma.py",    # optional backend: chromadb is not a declared dependency
+]
 
 [tool.coverage.report]
 show_missing = true

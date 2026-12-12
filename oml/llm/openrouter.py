@@ -111,8 +111,11 @@ class OpenRouterLLM(BaseLLM):
         if _app:
             extra_headers["X-Title"] = _app
 
+        # Newer openai SDKs refuse an empty key at construction time. Use a
+        # placeholder so a missing key surfaces as a 401 on the first call,
+        # as the warning above says, instead of crashing on init.
         self._client = OpenAI(
-            api_key=resolved_key,
+            api_key=resolved_key or "missing-openrouter-key",
             base_url=resolved_base,
             default_headers=extra_headers if extra_headers else None,
         )
